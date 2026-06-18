@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The screen styling lives in ComposeTheme.kt. This small platform theme
+         only controls the Activity window before Compose draws its first frame. -->
+    <style name="Theme.ComposeMigrationDemo" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#FFF8F5</item>
+        <item name="android:navigationBarColor">#FFF8F5</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
+
